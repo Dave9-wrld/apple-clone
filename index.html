@@ -1,0 +1,725 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Apple clone</title>
+  <link rel="stylesheet" href="apple.css" />
+</head>
+<body>
+
+  <!-- Hidden checkbox — the CSS-only toggle engine for the hamburger -->
+  <input type="checkbox" id="nav-toggle" class="nav-toggle-checkbox" />
+
+
+  <nav id="apple-nav">
+    <div class="nav-inner">
+
+      <label for="nav-toggle" class="hamburger-btn" aria-label="Toggle menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </label>
+
+      <div class="nav-item apple-logo">
+        <img src="images/icons8-apple-logo-24.png" alt="Apple Logo" />
+      </div>
+
+      <!-- STORE -->
+      <div class="nav-item nav-text-item">
+        <a>Store</a>
+        <div class="dropdown">
+          <div class="dropdown-inner">
+            <div class="dropdown-col dropdown-col--shop">
+              <div class="dropdown-col-header">Shop</div>
+              <a class="shop-link">Shop the Latest</a>
+              <a class="shop-link">Mac</a>
+              <a class="shop-link">iPad</a>
+              <a class="shop-link">iPhone</a>
+              <a class="shop-link">Apple Watch</a>
+              <a class="shop-link">Apple Vision Pro</a>
+              <a class="shop-link">AirPods</a>
+              <a class="shop-link">Accessories</a>
+            </div>
+            <div class="dropdown-divider"></div>
+            <div class="dropdown-col">
+              <div class="dropdown-col-header">Quick Links</div>
+              <a>Find a Store</a>
+              <a>Order Status</a>
+              <a>Apple Trade In</a>
+              <a>Financing</a>  
+              <a>Personal Setup</a>
+            </div>
+            <div class="dropdown-divider"></div>
+            <div class="dropdown-col">
+              <div class="dropdown-col-header">Shop Special Stores</div>
+              <a>Certified Refurbished</a>
+              <a>Education</a>
+              <a>Business</a>
+              <a>Veterans and Military</a>
+              <a>Government</a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- MAC -->
+      <div class="nav-item nav-text-item">
+        <a>Mac</a>
+        <div class="dropdown">
+          <div class="dropdown-inner">
+            <div class="dropdown-col dropdown-col--shop">
+              <div class="dropdown-col-header">Explore Mac</div>
+              <a class="shop-link">Explore All Mac</a>
+              <a class="shop-link">MacBook Neo</a>
+              <a class="shop-link">MacBook Air</a>
+              <a class="shop-link">MacBook Pro</a>
+              <a class="shop-link">iMac</a>
+              <a class="shop-link">Mac mini</a>
+              <a class="shop-link">Mac Studio</a>
+              <a class="shop-link">Displays</a>
+              <div class="dropdown-small-links">
+                <a>Compare Mac</a>
+                <a>Switch from PC to Mac</a>
+              </div>
+            </div>
+            <div class="dropdown-divider"></div>
+            <div class="dropdown-col">
+              <div class="dropdown-col-header">Shop Mac</div>
+              <a>Shop Mac</a>
+              <a>Help Me Choose</a>
+              <a>Mac Accessories</a>
+              <a>Apple Trade In</a>
+              <a>Financing</a>
+              <a>Personal Setup</a>
+            </div>
+            <div class="dropdown-divider"></div>
+            <div class="dropdown-col">
+              <div class="dropdown-col-header">More from Mac</div>
+              <a>Mac Support</a>
+              <a>AppleCare</a>
+              <a>macOS Tahoe</a>
+              <a>Apple Intelligence</a>
+              <a>Apps by Apple</a>
+              <a>Apple Creator Studio</a>
+              <a>Better with iPhone</a>
+              <a>iCloud+</a>
+              <a>Mac for Business</a>
+              <a>Education</a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- IPAD -->
+      <div class="nav-item nav-text-item">
+        <a>iPad</a>
+        <div class="dropdown">
+          <div class="dropdown-inner">
+            <div class="dropdown-col dropdown-col--shop">
+              <div class="dropdown-col-header">Explore iPad</div>
+              <a class="shop-link">Explore All iPad</a>
+              <a class="shop-link">iPad Pro</a>
+              <a class="shop-link">iPad Air</a>
+              <a class="shop-link">iPad</a>
+              <a class="shop-link">iPad mini</a>
+              <a class="shop-link">Apple Pencil</a>
+              <a class="shop-link">Keyboards</a>
+              <div class="dropdown-small-links">
+                <a>Compare iPad</a>
+              </div>
+            </div>
+            <div class="dropdown-divider"></div>
+            <div class="dropdown-col">
+              <div class="dropdown-col-header">Shop iPad</div>
+              <a>Shop iPad</a>
+              <a>iPad Accessories</a>
+              <a>Apple Trade In</a>
+              <a>Financing</a>
+              <a>Personal Setup</a>
+            </div>
+            <div class="dropdown-divider"></div>
+            <div class="dropdown-col">
+              <div class="dropdown-col-header">More from iPad</div>
+              <a>iPad Support</a>
+              <a>AppleCare</a>
+              <a>iPadOS 26</a>
+              <a>Apple Intelligence</a>
+              <a>Apps by Apple</a>
+              <a>Apple Creator Studio</a>
+              <a>iCloud+</a>
+              <a>Education</a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- IPHONE -->
+      <div class="nav-item nav-text-item">
+        <a>iPhone</a>
+        <div class="dropdown">
+          <div class="dropdown-inner">
+            <div class="dropdown-col dropdown-col--shop">
+              <div class="dropdown-col-header">Explore iPhone</div>
+              <a class="shop-link">Explore All iPhone</a>
+              <a class="shop-link">iPhone 17 Pro</a>
+              <a class="shop-link">iPhone Air</a>
+              <a class="shop-link">iPhone 17</a>
+              <a class="shop-link">iPhone 17e</a>
+              <a class="shop-link">iPhone 16</a>
+              <div class="dropdown-small-links">
+                <a>Compare iPhone</a>
+                <a>Switch from Android</a>
+              </div>
+            </div>
+            <div class="dropdown-divider"></div>
+            <div class="dropdown-col">
+              <div class="dropdown-col-header">Shop iPhone</div>
+              <a>Shop iPhone</a>
+              <a>iPhone Accessories</a>
+              <a>Apple Trade In</a>
+              <a>Carrier Deals at Apple</a>
+              <a>Financing</a>
+              <a>Personal Setup</a>
+            </div>
+            <div class="dropdown-divider"></div>
+            <div class="dropdown-col">
+              <div class="dropdown-col-header">More from iPhone</div>
+              <a>iPhone Support</a>
+              <a>AppleCare</a>
+              <a>iOS 26</a>
+              <a>Apple Intelligence</a>
+              <a>Apps by Apple</a>
+              <a>iPhone Privacy</a>
+              <a>Better with Mac</a>
+              <a>iCloud+</a>
+              <a>Wallet, Pay, Card</a>
+              <a>Siri</a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- WATCH -->
+      <div class="nav-item nav-text-item">
+        <a>Watch</a>
+        <div class="dropdown">
+          <div class="dropdown-inner">
+            <div class="dropdown-col dropdown-col--shop">
+              <div class="dropdown-col-header">Explore Watch</div>
+              <a class="shop-link">Explore All Apple Watch</a>
+              <a class="shop-link">Apple Watch Series 11</a>
+              <a class="shop-link">Apple Watch SE 3</a>
+              <a class="shop-link">Apple Watch Ultra 3</a>
+              <a class="shop-link">Apple Watch Nike</a>
+              <a class="shop-link">Apple Watch Herm&egrave;s</a>
+              <div class="dropdown-small-links">
+                <a>Compare Watch</a>
+                <a>Why Apple Watch</a>
+              </div>
+            </div>
+            <div class="dropdown-divider"></div>
+            <div class="dropdown-col">
+              <div class="dropdown-col-header">Shop Watch</div>
+              <a>Shop Apple Watch</a>
+              <a>Apple Watch Bands</a>
+              <a>Apple Watch Accessories</a>
+              <a>Apple Trade In</a>
+              <a>Financing</a>
+              <a>Personal Setup</a>
+            </div>
+            <div class="dropdown-divider"></div>
+            <div class="dropdown-col">
+              <div class="dropdown-col-header">More from Watch</div>
+              <a>Apple Watch Support</a>
+              <a>AppleCare</a>
+              <a>watchOS 26</a>
+              <a>Apple Watch For Your Kids</a>
+              <a>Apps by Apple</a>
+              <a>Apple Fitness+</a>
+              <a>Education</a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- VISION -->
+      <div class="nav-item nav-text-item">
+        <a>Vision</a>
+        <div class="dropdown">
+          <div class="dropdown-inner">
+            <div class="dropdown-col dropdown-col--shop">
+              <div class="dropdown-col-header">Explore Vision</div>
+              <a class="shop-link">Explore Apple Vision Pro</a>
+              <div class="dropdown-small-links">
+                <a>Tech Specs</a>
+              </div>
+            </div>
+            <div class="dropdown-divider"></div>
+            <div class="dropdown-col">
+              <div class="dropdown-col-header">Shop Vision</div>
+              <a>Shop Apple Vision Pro</a>
+              <a>Apple Vision Pro Accessories</a>
+              <a>Book a Demo</a>
+              <a>Financing</a>
+              <a>Personal Setup</a>
+            </div>
+            <div class="dropdown-divider"></div>
+            <div class="dropdown-col">
+              <div class="dropdown-col-header">More from Vision</div>
+              <a>Apple Vision Pro Support</a>
+              <a>AppleCare</a>
+              <a>visionOS 26</a>
+              <a>Apple Vision Pro for Enterprise</a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- AIRPODS -->
+      <div class="nav-item nav-text-item">
+        <a>AirPods</a>
+        <div class="dropdown">
+          <div class="dropdown-inner">
+            <div class="dropdown-col dropdown-col--shop">
+              <div class="dropdown-col-header">Explore AirPods</div>
+              <a class="shop-link">Explore All AirPods</a>
+              <a class="shop-link">AirPods 4</a>
+              <a class="shop-link">AirPods Pro 3</a>
+              <a class="shop-link">AirPods Max 2</a>
+              <div class="dropdown-small-links">
+                <a>Compare AirPods</a>
+              </div>
+            </div>
+            <div class="dropdown-divider"></div>
+            <div class="dropdown-col">
+              <div class="dropdown-col-header">Shop AirPods</div>
+              <a>Shop AirPods</a>
+              <a>AirPods Accessories</a>
+            </div>
+            <div class="dropdown-divider"></div>
+            <div class="dropdown-col">
+              <div class="dropdown-col-header">More from AirPods</div>
+              <a>AirPods Support</a>
+              <a>AppleCare</a>
+              <a>Hearing Health</a>
+              <a>Apple Music</a>
+              <a>Apple Fitness+</a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- TV & HOME -->
+      <div class="nav-item nav-text-item">
+        <a>TV &amp; Home</a>
+        <div class="dropdown">
+          <div class="dropdown-inner">
+            <div class="dropdown-col dropdown-col--shop">
+              <div class="dropdown-col-header">Explore TV &amp; Home</div>
+              <a class="shop-link">Explore TV &amp; Home</a>
+              <a class="shop-link">Apple TV 4K</a>
+              <a class="shop-link">HomePod</a>
+              <a class="shop-link">HomePod mini</a>
+            </div>
+            <div class="dropdown-divider"></div>
+            <div class="dropdown-col">
+              <div class="dropdown-col-header">Shop TV &amp; Home</div>
+              <a>Shop Apple TV 4K</a>
+              <a>Shop HomePod</a>
+              <a>Shop HomePod mini</a>
+              <a>Shop Siri Remote</a>
+              <a>TV &amp; Home Accessories</a>
+            </div>
+            <div class="dropdown-divider"></div>
+            <div class="dropdown-col">
+              <div class="dropdown-col-header">More from TV &amp; Home</div>
+              <a>Apple TV Support</a>
+              <a>HomePod Support</a>
+              <a>AppleCare for Apple TV</a>
+              <a>AppleCare for HomePod</a>
+              <a>Apple TV app</a>
+              <a>Apple TV</a>
+              <a>Home app</a>
+              <a>Apple Music</a>
+              <a>Siri</a>
+              <a>AirPlay</a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- ENTERTAINMENT -->
+      <div class="nav-item nav-text-item">
+        <a>Entertainment</a>
+        <div class="dropdown">
+          <div class="dropdown-inner">
+            <div class="dropdown-col dropdown-col--shop">
+              <div class="dropdown-col-header">Explore Entertainment</div>
+              <a class="shop-link">Explore Entertainment</a>
+              <a class="shop-link">Apple One</a>
+              <a class="shop-link">Apple TV+</a>
+              <a class="shop-link">Apple Music</a>
+              <a class="shop-link">Apple Arcade</a>
+              <a class="shop-link">Apple Fitness+</a>
+              <a class="shop-link">Apple News+</a>
+              <a class="shop-link">Apple Podcasts</a>
+              <a class="shop-link">Apple Books</a>
+              <a class="shop-link">App Store</a>
+            </div>
+            <div class="dropdown-divider"></div>
+            <div class="dropdown-col">
+              <div class="dropdown-col-header">Support</div>
+              <a>Apple TV+ Support</a>
+              <a>Apple Music Support</a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- ACCESSORIES -->
+      <div class="nav-item nav-text-item">
+        <a>Accessories</a>
+        <div class="dropdown">
+          <div class="dropdown-inner">
+            <div class="dropdown-col dropdown-col--shop">
+              <div class="dropdown-col-header">Shop Accessories</div>
+              <a class="shop-link">Shop All Accessories</a>
+              <a class="shop-link">Mac</a>
+              <a class="shop-link">iPad</a>
+              <a class="shop-link">iPhone</a>
+              <a class="shop-link">Apple Watch</a>
+              <a class="shop-link">Apple Vision Pro</a>
+              <a class="shop-link">AirPods</a>
+              <a class="shop-link">TV &amp; Home</a>
+            </div>
+            <div class="dropdown-divider"></div>
+            <div class="dropdown-col">
+              <div class="dropdown-col-header">Explore Accessories</div>
+              <a>Made by Apple</a>
+              <a>Beats</a>
+              <a>AirTag</a>
+              <a>Assistive Technologies</a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- SUPPORT -->
+      <div class="nav-item nav-text-item">
+        <a>Support</a>
+        <div class="dropdown">
+          <div class="dropdown-inner">
+            <div class="dropdown-col dropdown-col--shop">
+              <div class="dropdown-col-header">Explore Support</div>
+              <a class="shop-link">iPhone</a>
+              <a class="shop-link">Mac</a>
+              <a class="shop-link">iPad</a>
+              <a class="shop-link">Watch</a>
+              <a class="shop-link">Apple Vision Pro</a>
+              <a class="shop-link">AirPods</a>
+              <a class="shop-link">Music</a>
+              <a class="shop-link">TV</a>
+              <div class="dropdown-small-links">
+                <a>Explore Support</a>
+              </div>
+            </div>
+            <div class="dropdown-divider"></div>
+            <div class="dropdown-col">
+              <div class="dropdown-col-header">Get Help</div>
+              <a>Community</a>
+              <a>Check Coverage</a>
+              <a>Genius Bar</a>
+              <a>Repair</a>
+            </div>
+            <div class="dropdown-divider"></div>
+            <div class="dropdown-col">
+              <div class="dropdown-col-header">Helpful Topics</div>
+              <a>Get AppleCare</a>
+              <a>Apple Account and Password</a>
+              <a>Billing &amp; Subscriptions</a>
+              <a>Accessibility</a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Search + Bag icons — always visible, grouped -->
+      <div class="nav-icons">
+        <div class="nav-item">
+          <img src="images/icons8-search-50.png" alt="Search Icon" style="width: 15px; height: 15px;" />
+        </div>
+        <div class="nav-item">
+          <img src="images/icons8-shopping-bag-50.png" alt="Shopping Bag Icon" style="width: 15px; height: 15px;" />
+        </div>
+      </div>
+
+    </div>
+  </nav>
+  <!--end of navbar-->
+
+  <!-- Mobile Menu — shown/hidden purely via the checkbox :checked state in CSS -->
+  <div class="mobile-menu">
+    <div class="mobile-menu-inner">
+      <a class="mobile-nav-link">Store</a>
+      <a class="mobile-nav-link">Mac</a>
+      <a class="mobile-nav-link">iPad</a>
+      <a class="mobile-nav-link">iPhone</a>
+      <a class="mobile-nav-link">Watch</a>
+      <a class="mobile-nav-link">Vision</a>
+      <a class="mobile-nav-link">AirPods</a>
+      <a class="mobile-nav-link">TV &amp; Home</a>
+      <a class="mobile-nav-link">Entertainment</a>
+      <a class="mobile-nav-link">Accessories</a>
+      <a class="mobile-nav-link">Support</a>
+    </div>
+  </div>
+
+  <!--start of hero section 1-->
+  <section class="hero1">
+    <h1 class="hero-title">iPhone 17 Pro</h1>
+    <p class="hero-subtitle">All out pro</p>
+    <div class="hero-buttons">
+      <a class="btn-primary" href="#">Learn more</a>
+      <a class="btn-secondary" href="#">Buy</a>
+    </div>
+  </section>
+  <!--end of hero section 1-->
+
+  <!--start of hero section 2-->
+  <section class="hero2">
+    <h1 class="hero-title"> iPhone 17</h1>
+    <p class="hero-subtitle">Magichromatic</p>
+    <div class="hero-buttons">
+      <a class="btn-primary" href="#">Learn more</a>
+      <a class="btn-secondary" href="#">Buy</a>
+    </div>
+  </section>
+  <!--end of hero section 2-->
+
+  <!--start of hero section 3-->
+  <section class="hero3">
+    <h1 class="hero-title3">iPad <em>air</em></h1>
+    <p class="hero-subtitle">Now supercharged by M4.</p>
+    <div class="hero-buttons">
+      <a class="btn-primary">Learn more</a>
+      <a class="btn-secondary">Buy</a>
+    </div>
+  </section>
+  <!--end of hero section 3-->
+
+  <!--start of hero section 4-->
+  <section class="hero4">
+    <div class="hero4-left">
+      <p class="hero4-subtitle">Apple Worldwide Developers Conference.<br>Join us online June 8–12.</p>
+      <a class="btn-primary">Learn more</a>
+    </div>
+    <div class="hero4-right">
+      <h1 class="hero4-title">Apple for College</h1>
+      <p class="hero4-subtitle">Mac and iPad. Major in any field.</p>
+      <a class="btn-primary">Learn more</a>
+    </div>
+  </section>
+  <!--end of hero section 4-->
+
+  <!--start of hero section 5-->
+  <section class="hero5">
+    <div class="hero5-left">
+      <h1 class="hero5-title">iPad <em>air</em></h1>
+      <p class="hero5-subtitle">Now supercharged by M4.</p>
+      <div class="hero-buttons">
+        <a class="btn-primary">Learn more</a>
+        <a class="btn-secondary">Buy</a>
+      </div>
+    </div>
+    <div class="hero5-right">
+      <h1 class="hero5-title-right">
+        <img src="images/icons8-apple-logo-24.png" alt="Apple" class="card-apple-logo" />Card
+      </h1>
+      <p class="hero5-subtitle-right">Special new Apple Card<br>and AirPods Pro 3 offer.</p>
+      <p class="hero5-fine-print">Limitations and spend requirements apply.¹</p>
+      <a class="btn-primary">Learn more</a>
+    </div>
+  </section>
+  <!--end of hero section 5-->
+
+  <!--start of hero section 6-->
+  <section class="hero6">
+    <div class="hero6-left">
+      <h1 class="hero6-title">
+        <img src="images/icons8-apple-logo-24.png" alt="Apple" class="card-apple-logo" />Trade In
+      </h1>
+      <p class="hero6-subtitle">Get up to $195–$685 in credit when you trade in iPhone 13 or higher.²</p>
+      <a class="btn-primary">Get your estimate</a>
+    </div>
+    <div class="hero6-right">
+      <h1 class="hero6-title-right">Any condition carrier deals are here.</h1>
+      <p class="hero6-subtitle-right">Select carriers accept eligible trade-in devices in any condition. Other offers available.³</p>
+      <a class="btn-primary">Find your deal</a>
+    </div>
+  </section>
+  <!--end of hero section 6-->
+
+  <!--start of hero section 7 - Entertainment Carousel-->
+  <section class="hero7">
+    <h2 class="hero7-title">Endless entertainment.</h2>
+    <div class="carousel">
+      <div class="carousel-item" style="background-image: url(images/2500x1336sr.jpg)"></div>
+      <div class="carousel-item" style="background-image: url(images/2500jhj.jpg)"></div>
+      <div class="carousel-item" style="background-image: url(images/2500.jpg)"></div>
+      <div class="carousel-item" style="background-image: url(images/2500x1367.jpg)"></div>
+      <div class="carousel-item" style="background-image: url(images/baseball.jpg)"></div>
+    </div>
+  </section>
+  <!--end of hero section 7-->
+
+  <!--start of hero section 8 - Mini Carousel-->
+  <section class="hero8">
+    <div class="mini-carousel">
+      <div class="mini-carousel-item" style="background-image: url(images/davido.jpg)">
+        <span class="mini-badge">
+          <img src="images/icons8-apple-logo-24.png" class="mini-badge-logo" />Fitness+
+        </span>
+        <div class="mini-caption">
+          <p class="mini-caption-desc">Strength with Jenn • Music by Davido</p>
+          <button style="border-radius: 16px; padding: 7px;">Watch now</button>
+        </div>
+      </div>
+      <div class="mini-carousel-item" style="background-image: url(images/kitty.jpg)">
+        <span class="mini-badge">
+          <img src="images/icons8-apple-logo-24.png" class="mini-badge-logo" />Music
+        </span>
+        <div class="mini-caption">
+          <p class="mini-caption-desc">Hello Kitty Island Adventure</p>
+          <button style="border-radius: 16px; padding: 7px;">Play now</button>
+        </div>
+      </div>
+      <div class="mini-carousel-item" style="background-image: url(images/powerwash.jpg)">
+        <span class="mini-badge">
+          <img src="images/icons8-apple-logo-24.png" class="mini-badge-logo" />Arcade
+        </span>
+        <div class="mini-caption">
+          <p class="mini-caption-desc">PowerWash Simulator</p>
+          <button style="border-radius: 16px; padding: 7px;">Play now</button>
+        </div>
+      </div>
+      <div class="mini-carousel-item" style="background-image: url(images/bob.jpg)">
+        <span class="mini-badge">
+          <img src="images/icons8-apple-logo-24.png" class="mini-badge-logo" />Arcade
+        </span>
+        <div class="mini-caption">
+          <p class="mini-caption-desc">SpongeBob:patty pursuit 2</p>
+          <button style="border-radius: 16px; padding: 7px;">Play now</button>
+        </div>
+      </div>
+      <div class="mini-carousel-item" style="background-image: url(images/fitness.jpg)">
+        <span class="mini-badge">
+          <img src="images/icons8-apple-logo-24.png" class="mini-badge-logo" />Fitness+
+        </span>
+        <div class="mini-caption">
+          <p class="mini-caption-desc">Treadmill with Sherica</p>
+          <button style="border-radius: 16px; padding: 7px;">Watch now</button>
+        </div>
+      </div>
+    </div>
+  </section>
+  <!--end of hero section 8-->
+
+  <!-- LEGAL SECTION -->
+  <section class="legal-section">
+    <ol class="legal-list">
+      <li>Subject to credit approval. The cost of AirPods Pro 3, for purposes of this offer, does not include applicable taxes, fees, or other charges. Offer may be modified at any time and is not available to applicants who have had this card or who have another pending or approved application for the card. New Apple Card account owners who (1) first open a new Apple Card account and (2) then use it to buy AirPods Pro 3 directly from Apple, May 18, 2026, through June 15, 2026 ("Qualifying Period"), will qualify to earn up to $250 total Bonus Daily Cash after meeting the following spend requirements: beginning July 1, 2026, through April 30, 2027 ("Offer Period"), earn $25 Bonus Daily Cash each month when you use your new Apple Card to make a minimum of ten (10) purchases of any amount ($0.01 or higher) that post to your account each month ("Qualifying Purchases"). AirPods Pro 3 purchases must be made directly from Apple (online or in an Apple Store) using the new Apple Card. Refurbished products, other AirPods models, purchases from third‑party retailers, international purchases, and purchases for business purposes such as company bulk orders are excluded. All AirPods Pro 3 payment options from Apple using Apple Card are eligible for this offer including pay in full or financing via Apple Card Monthly Installments, and regardless of whether a trade-in value was applied to reduce the purchase cost. The qualifying AirPods Pro 3 purchase cannot be made entirely with an Apple Gift Card or Apple Account balance. The AirPods Pro 3 purchase does not count toward the ten (10) Qualifying Purchases required in any month during Offer Period. Returning the qualifying AirPods Pro 3 purchase may result in forfeiture of eligibility for this offer.
+      <br><br>
+      To facilitate this offer and to confirm your AirPods Pro 3 purchase qualifies for this offer, Goldman Sachs will share certain Apple transaction information with Apple, and Apple will provide Goldman Sachs with a confirmation of your qualifying AirPods Pro 3 purchase. Any personal information processed by Apple or Goldman Sachs under this offer will be handled in accordance with the respective Apple and Goldman Sachs privacy policies.
+      <br><br>
+      You can choose to direct Daily Cash to a Savings account or to an Apple Cash account. Apple Card is issued and Savings accounts are provided by Goldman Sachs Bank USA, Salt Lake City Branch, Member FDIC. The Apple Cash card is issued by Green Dot Bank, Member FDIC.</li>
+
+      <li>Trade‑in values will vary based on the condition, year, and configuration of your eligible trade‑in device. Not all devices are eligible for credit. You must be at least the age of majority to be eligible to trade in for credit or for an Apple Gift Card. Trade‑in value may be applied toward qualifying new device purchase, or added to an Apple Gift Card. Actual value awarded is based on receipt of a qualifying device matching the description provided when estimate was made. Sales tax may be assessed on full value of a new device purchase. Apple or its trade‑in partners reserve the right to refuse, cancel, or limit quantity of any trade‑in transaction for any reason. Restrictions and limitations may apply.
+      <br><br>
+      <strong>AT&amp;T iPhone 17 Pro, iPhone 17 Pro Max, and iPhone 17 Special Deal:</strong> Monthly price (if shown) reflects net monthly payment, after application of AT&amp;T trade-in credit applied over 36 months. Max bill credits will not exceed the cost of the device. Requires upgrade of an existing line or activation of a new line. Tax on full retail price due at sale. Activation/Upgrade Fee: $35. Limited time offer; subject to change. Price for iPhone 17 includes $30 AT&amp;T connectivity discount. Activation required.
+      <br><br>
+      <strong>Boost Mobile iPhone 17 and iPhone Air Special Deal:</strong> Buy an iPhone 17 Pro, iPhone 17 Pro Max, iPhone Air, or iPhone 17 and get $830 in bill credits applied over 36 months. No trade-in required. Requires activation of a new line, Boost Mobile Infinite Access plan and purchase on qualifying 36-month 0% APR installment plan. Limited-time offer; subject to change. Price for iPhone 17 includes $30 Boost Mobile connectivity discount. Activation required.
+      <br><br>
+      <strong>T-Mobile iPhone 17 and iPhone Air Special Deal:</strong> Monthly price (if shown) reflects net monthly payment, after application of T-Mobile trade-in credit applied over 24 months. Any Condition trade-in offer requires Experience Beyond or Go5G Next plan. Max bill credits will not exceed the cost of the device. Price for iPhone 17 includes $30 T-Mobile connectivity discount. Contact T-Mobile before cancelling entire account to continue remaining bill credits, or credits stop &amp; balance on required finance agreement is due. Bill credits end if you pay off early.
+      <br><br>
+      <strong>Verizon iPhone 17 and iPhone Air Special Deal:</strong> Monthly price (if shown) reflects net monthly payment, after application of Verizon trade-in credit applied over 36 months. Max bill credits will not exceed the cost of the device. Price for iPhone 17 includes $30 Verizon connectivity discount.</li>
+
+      <li><strong>AT&amp;T iPhone 17e Special Deal:</strong> Monthly price (if shown) reflects net monthly payment, after application of AT&amp;T bill credit applied over 36 months. Requires upgrade of an existing line or activation of a new line. Activation/Upgrade Fee: $35. Limited-time offer; subject to change. Activation required.
+      <br><br>
+      <strong>T-Mobile iPhone 17e Special Deal:</strong> Monthly price (if shown) reflects net monthly payment, after application of T-Mobile trade-in credit applied over 24 months. Any Condition trade-in offer requires Experience Beyond or Go5G Next plan. Contact T-Mobile before cancelling entire account to continue remaining bill credits, or credits stop &amp; balance on required finance agreement is due. Bill credits end if you pay off early.
+      <br><br>
+      <strong>Verizon iPhone 17e Special Deal:</strong> Monthly price (if shown) reflects net monthly payment, after application of Verizon trade-in credit applied over 36 months.
+      <br><br>
+      <strong>AT&amp;T iPhone 16 Special Deal:</strong> Monthly price (if shown) reflects net monthly payment, after application of AT&amp;T bill credit applied over 36 months. Requires upgrade of an existing line or activation of a new line. Activation/Upgrade Fee: $35. Limited-time offer; subject to change. Activation required.
+      <br><br>
+      <strong>T-Mobile iPhone 16 Special Deal:</strong> Monthly price (if shown) reflects net monthly payment, after application of T-Mobile trade-in credit applied over 24 months. Price for iPhone 16 and iPhone 16 Plus includes $30 T-Mobile connectivity discount. Contact T-Mobile before cancelling entire account to continue remaining bill credits, or credits stop &amp; balance on required finance agreement is due. Bill credits end if you pay off early.
+      <br><br>
+      <strong>Verizon iPhone 16, iPhone 16 Plus No Trade-in Required Deal:</strong> Monthly price (if shown) reflects net monthly payment, after application of Verizon bill credit applied over 36 months. Must be a new Verizon customer or adding a new line to an existing Verizon account. Price for iPhone 16 and iPhone 16 Plus includes $30 Verizon connectivity discount. Activation required.</li>
+    </ol>
+    <p class="legal-note">A subscription is required for Apple Arcade, Apple Fitness+, Apple Music, and Apple TV.</p>
+    <p class="legal-note">Features are subject to change. Some features, applications, and services may not be available in all regions or all languages.</p>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="apple-footer">
+    <div class="footer-links-section">
+      <p class="footer-top-text">More ways to shop: <a class="footer-link-blue">Find an Apple Store</a> or <a class="footer-link-blue">other retailer</a> near you. Or call <a class="footer-link-blue">1-800-MY-APPLE</a> (1-800-692-7753).</p>
+    </div>
+    <div class="footer-inner">
+      <div class="footer-col">
+        <h4>Shop and Learn</h4>
+        <a>Store</a><a>Mac</a><a>iPad</a><a>iPhone</a><a>Watch</a>
+        <a>Vision</a><a>AirPods</a><a>TV &amp; Home</a><a>AirTag</a>
+        <a>Accessories</a><a>Gift Cards</a>
+        <h4>Apple Wallet</h4>
+        <a>Wallet</a><a>Apple Card</a><a>Apple Pay</a><a>Apple Cash</a>
+      </div>
+      <div class="footer-col">
+        <h4>Account</h4>
+        <a>Manage Your Apple Account</a><a>Apple Store Account</a><a>iCloud.com</a>
+        <h4>Entertainment</h4>
+        <a>Apple One</a><a>Apple TV</a><a>Apple Music</a><a>Apple Arcade</a>
+        <a>Apple Fitness+</a><a>Apple News+</a><a>Apple Podcasts</a>
+        <a>Apple Books</a><a>App Store</a>
+      </div>
+      <div class="footer-col">
+        <h4>Apple Store</h4>
+        <a>Find a Store</a><a>Genius Bar</a><a>Today at Apple</a>
+        <a>Group Reservations</a><a>Apple Camp</a><a>Apple Store App</a>
+        <a>Certified Refurbished</a><a>Apple Trade In</a><a>Financing</a>
+        <a>Carrier Deals at Apple</a><a>Order Status</a><a>Shopping Help</a>
+      </div>
+      <div class="footer-col">
+        <h4>For Business</h4>
+        <a>Apple and Business</a><a>Shop for Business</a>
+        <h4>For Education</h4>
+        <a>Apple and Education</a><a>Shop for K-12</a><a>Shop for College</a>
+        <h4>For Healthcare</h4>
+        <a>Apple and Healthcare</a>
+        <h4>For Government</h4>
+        <a>Apple and Government</a><a>Shop for Veterans and Military</a>
+        <a>Shop for State and Local Employees</a><a>Shop for Federal Employees</a>
+      </div>
+      <div class="footer-col">
+        <h4>Apple Values</h4>
+        <a>Accessibility</a><a>Education</a><a>Environment</a>
+        <a>Inclusion and Diversity</a><a>Privacy</a>
+        <a>Racial Equity and Justice</a><a>Supply Chain Innovation</a>
+        <h4>About Apple</h4>
+        <a>Newsroom</a><a>Apple Leadership</a><a>Career Opportunities</a>
+        <a>Investors</a><a>Ethics &amp; Compliance</a><a>Events</a>
+        <a>Contact Apple</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>Copyright &copy; 2026 Apple Inc. All rights reserved.</p>
+      <div class="footer-bottom-nav">
+        <a>Privacy Policy</a><span>|</span><a>Terms of Use</a><span>|</span>
+        <a>Sales and Refunds</a><span>|</span><a>Legal</a><span>|</span><a>Site Map</a>
+      </div>
+      <p>United States</p>
+    </div>
+  </footer>
+
+</body>
+</html>
